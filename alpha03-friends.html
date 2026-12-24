@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Christmas Wishes 2026 • Friends Edition</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#071328;color:#fff3d5;font:16px system-ui;text-align:center}main{position:relative;height:100svh;min-height:590px;overflow:hidden;background:radial-gradient(ellipse at 50% 85%,#467da0,#132e50 49%,#060e23 95%)}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}
+header,footer{position:absolute;width:100%;pointer-events:none}header{top:6%}footer{bottom:5%}small{font:bold 10px system-ui;letter-spacing:3px;text-transform:uppercase;color:#f9d99b}
+h1,h2{font:normal clamp(41px,min(10vw,8vh),88px)/1 Georgia;margin:2vh 0 0;text-shadow:0 0 26px #ffd99b55}i{display:block;color:#ffdc95}button{pointer-events:auto;cursor:pointer;border:1px solid #ffdf99;border-radius:50px;background:#ffe3aa;color:#192540;font:bold 15px system-ui;padding:14px 28px;box-shadow:0 4px 28px #ffc66a40}
+footer p{font-size:14px;margin:0 0 15px;text-shadow:0 1px 4px #071328,0 1px 8px #071328}#top{position:absolute;left:50%;top:35%;transform:translate(-50%,-50%);background:none;border:0;box-shadow:none;color:#ffe298;font-size:46px;text-shadow:0 0 16px orange;padding:5px 18px}
+dialog{width:min(90%,395px);border:5px double #c29f64;background:#fff7e6;color:#24334c;border-radius:14px;padding:32px 24px}dialog::backdrop{background:#020b21bd}dialog small{color:#90542b}h2{font-size:33px;font-style:italic}dialog h2,dialog p{font-family:"Times New Roman","Noto Serif",serif}dialog p{font-size:19px;line-height:1.55}dialog button{background:#183351;color:white}button:active{opacity:.8}
+dialog{max-height:90dvh;overflow-y:auto}dialog p{margin:14px 0}@media(max-height:850px),(max-width:480px){dialog{padding:20px 16px}dialog p{font-size:17px;line-height:1.4;margin:12px 0}dialog h2{margin-top:10px}}
+#gift{isolation:isolate}main.intro header,main.intro footer,main.intro #top{visibility:hidden}main{background-color:#09162b}header{top:4%}footer{bottom:3%}h1{margin-top:1vh;font-size:clamp(36px,min(11vw,7vh),82px)}
+dialog{max-height:90dvh;overflow:auto}
+#gift{position:absolute;inset:0;z-index:5;background:radial-gradient(ellipse at 50% 58%,#37566880,#09142b55 54%,#040d21aa);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4vh;overflow:hidden}
+#gift[hidden]{display:none}
+#gift h1{font-size:clamp(40px,min(12vw,8vh),90px);line-height:1.1}
+#gift small{letter-spacing:4px}
+#unwrap{background:transparent;border:0;box-shadow:none;color:#fff3d7;display:grid;justify-items:center;gap:34px;padding:16px}
+#unwrap:focus-visible{outline:2px solid gold}
+#unwrap span{border:1px solid #ffdf9999;background:#09183199;padding:14px 32px;border-radius:30px}
+.parcel{font-size:clamp(13px,min(4vw,2.25vh),23px);width:11em;height:8.4em;margin-top:3em;position:relative;background:linear-gradient(115deg,#d35050,#9d1835 51%,#63152c);box-shadow:inset 0 1.6em 1em #38001f80,0 1.3em 2em #020817aa,0 0 5em #ffba6855;border-radius:.3em;animation:bob 3s ease-in-out infinite}
+.parcel:after,.lid:after{content:"";position:absolute;inset:0 40%;background:linear-gradient(90deg,#b3752e,#ffefa5 40%,#efb95a 75%,#bc8032)}
+.lid{position:absolute;top:-1em;left:-5%;width:110%;height:2.3em;background:linear-gradient(115deg,#ff7670,#ba213a 55%,#8c162d);border-radius:.3em;z-index:1;box-shadow:0 .2em .3em #35001566}
+.lid b{position:absolute;bottom:95%;left:49%;width:4em;height:2.55em;border:.56em solid #ffd477;border-radius:80% 50% 80% 10%;transform-origin:0 100%;transform:rotate(-14deg);background:#b86a3922}
+.lid b+b{transform:scaleX(-1) rotate(-14deg)}
+#gift:after{content:"";position:absolute;pointer-events:none;width:160vmax;aspect-ratio:1;background:radial-gradient(#fffce2 0%,#ffdd97 32%,transparent 68%);transform:scale(0)}
+.opening .lid{animation:lift .85s ease-in forwards}
+.opening:after{animation:flash 1.35s forwards}
+#gift.opening{animation:fade 1.55s forwards}
+main:not(.intro) canvas{animation:arrive 1.7s ease-out}
+@keyframes bob{50%{transform:translateY(-.55em) rotate(2deg)}}
+@keyframes lift{25%{transform:translateY(-.8em) rotate(-5deg)}100%{transform:translate(4em,-14em) rotate(42deg);opacity:0}}
+@keyframes flash{0%,21%{transform:scale(0)}80%,100%{transform:scale(1)}}
+@keyframes fade{0%,66%{opacity:1}100%{opacity:0}}
+@keyframes arrive{from{transform:scale(1.25)}to{transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){*,:after{animation:none!important}}
+
+#mail{position:absolute;left:50%;top:72%;transform:translate(-50%,-50%);border:2px solid #b47c40;border-radius:6px;background:#ffebba;width:76px;height:48px;padding:0;box-shadow:0 0 24px #ffc966aa}
+#mail:before{content:"";position:absolute;inset:0;background:linear-gradient(#fff6dc,#ebbf77);clip-path:polygon(0 0,100% 0,50% 72%)}
+#mail:after{content:"✦";position:absolute;inset:42% 0 auto;margin:auto;width:22px;line-height:22px;border-radius:50%;background:#ac2637;color:#ffe2a2}
+@media(prefers-reduced-motion:no-preference){#mail{animation:deliver .8s ease-out both}dialog[open]{animation:unfold .35s ease-out}}
+@keyframes deliver{from{opacity:0;transform:translate(-50%,-130%) rotate(-15deg) scale(.3)}}
+@keyframes unfold{from{opacity:0;transform:translateY(35px) scale(.92)}}
+footer{bottom:2%}footer p{margin-bottom:9px}footer div{margin-top:8px!important}
+@media(max-height:700px){footer p{font-size:13px}footer button{padding:10px 24px}footer div{margin-top:4px!important}}
+
+#skyStar{position:absolute;left:16%;top:31%;transform:translate(-50%,-50%);width:60px;height:60px;padding:0;border:0;background:radial-gradient(circle,#ffcd7166,transparent 68%);box-shadow:none;color:#fff7ca;font-size:35px;text-shadow:0 0 10px #ffc050;z-index:2}
+#skyStar:before,#skyStar:after{content:"✦";position:absolute;font-size:13px;top:5px;right:5px}
+#skyStar:after{top:35px;left:-42px;font-size:10px}
+#dream{max-height:88dvh;overflow:auto;padding:24px 18px}
+#dream h2{margin:12px 0;font-size:29px}
+#dream p{margin:12px 0}
+#dream textarea{width:100%;padding:12px;border:1px solid #b99960;border-radius:10px;background:#fffcf6;color:#132b46;font:18px/1.45 "Times New Roman",serif;resize:vertical}
+#dream .note{font:13px/1.45 system-ui;color:#604621}
+#dreamText{white-space:pre-wrap;overflow-wrap:anywhere}
+#dream button,dialog .wishLink{margin:4px;padding:12px 17px}
+dialog button.secondary{background:transparent;color:#173351;border:1px solid #b99654;box-shadow:none}
+dialog .wishLink{display:block;margin:8px auto;background:#813449}
+#skyNote{position:absolute;top:41%;left:50%;transform:translateX(-50%);width:min(90%,360px);pointer-events:none;background:#08172de6;border-radius:20px;font-size:14px;line-height:1.45}
+#skyNote:not(:empty){padding:12px}
+@media(prefers-reduced-motion:no-preference){
+#skyStar.rise{animation:wishFlight 1.9s ease-in-out both}
+#skyStar:not(.rise){animation:twinkle 3s ease-in-out infinite}
+@keyframes twinkle{50%{filter:brightness(1.6);text-shadow:0 0 23px #ffe18c}}
+@keyframes wishFlight{
+0%{top:72%;left:50%;opacity:0;transform:translate(-50%,-50%) scale(.15)}
+18%{opacity:1;top:66%;left:55%;filter:brightness(2)}
+52%{top:50%;left:36%;transform:translate(-50%,-50%) rotate(150deg) scale(1.4)}
+85%{top:30%;left:15%;filter:brightness(2)}
+100%{top:31%;left:16%;transform:translate(-50%,-50%) rotate(360deg)}
+}}
+</style>
+<main class="intro"><canvas aria-hidden="true"></canvas>
+<header><small>✧　24 · 12 · 2026　✧</small><h1>Christmas<i>Wishes</i></h1></header>
+<button id="top" aria-label="Thắp sáng cây thông">✦</button>
+<button hidden id="mail" aria-label="Đọc thư dưới tán thông"></button><footer><p aria-live="polite">Chạm vào ngôi sao để thắp sáng cây thông</p><button id="go">Thắp sáng cây thông</button><div style="margin-top:17px"><small>Friends Edition · Mimi</small></div></footer><section id="gift" aria-label="Quà Giáng Sinh">
+<small>✦　24 · 12 · 2026　✦</small>
+<h1>Christmas<i>Wishes</i></h1>
+<button id="unwrap" aria-label="Mở hộp quà"><div class="parcel" aria-hidden="true"><div class="lid"><b></b><b></b></div></div><span>Chạm để mở quà</span></button>
+<small>Gửi bạn · Mimi</small></section><button hidden id="skyStar" aria-label="Đọc điều ước năm 2027">✦</button><div id="skyNote" role="status"></div></main>
+<dialog><small>❄　Merry Christmas　❄</small><h2>Gửi bạn,</h2><div id="wish"><p>Giữa những ngày cuối năm bận rộn, mong rằng món quà nhỏ này sẽ mang đến cho bạn một chút niềm vui và sự ấm áp.</p><p>Cảm ơn bạn vì đã cùng đồng hành trong công việc suốt khoảng thời gian vừa qua.</p><p>Chúc bạn một mùa Giáng Sinh an lành, một năm mới nhiều sức khỏe, thuận lợi và những điều tốt đẹp.</p><p>Mong rằng mọi nỗ lực của bạn đều sẽ được đền đáp xứng đáng.</p></div><p><em>Merry Christmas &amp; Happy New Year!</em></p><p>— Mimi ♡</p><button>Trở về dưới tán thông</button></dialog><dialog id="dream" aria-labelledby="dreamTitle">
+<small>✦　2027　✦</small><h2 id="dreamTitle">Điều ước của bạn</h2>
+<p id="dreamText"></p>
+<textarea id="dreamInput" rows="4" maxlength="240" aria-label="Điều ước năm 2027" placeholder="Năm 2027, mình mong…"></textarea>
+<p class="note" id="dreamNote" role="status"></p>
+<button id="sendDream">Gửi lên bầu trời</button>
+<button class="secondary" id="editDream">Viết lại</button>
+<button class="secondary" id="eraseDream">Xóa</button>
+<button class="secondary" id="exitDream">Để sau</button>
+</dialog>
+<script>
+const $=s=>document.querySelector(s),canvas=$('canvas'),ctx=canvas.getContext('2d'),bg=document.createElement('canvas'),c=bg.getContext('2d'),go=$('#go'),star=$('#top'),letter=$('dialog'),quiet=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const gift=$('#gift'),unwrap=$('#unwrap');
+const variants=[null,...[
+  [
+    "Chúc bạn có một buổi tối được ăn cơm khi canh còn nóng, nghe trọn một bài nhạc mình thích và ngủ một giấc thật ngon.",
+    "Cảm ơn bạn đã cùng Mimi đi qua những ngày cuối năm bận rộn. Mong năm tới sẽ có thêm thật nhiều buổi tối thảnh thơi như thế."
+  ],
+  [
+    "Có những việc chỉ khi tự tay làm mới biết cần bao nhiêu kiên nhẫn. Giáng Sinh này, Mimi muốn gửi một lời cảm ơn đến bạn vì những điều bạn vẫn âm thầm làm mỗi ngày.",
+    "Chúc bạn một năm mới có nhiều cơ hội để thể hiện điều mình làm tốt và được ghi nhận xứng đáng."
+  ],
+  [
+    "Nếu hôm nay bạn vẫn còn một ca làm, chúc mọi việc thật suôn sẻ, để lúc tan ca bạn còn kịp ngắm phố lên đèn.",
+    "Mong trên đường về sẽ có một điều nho nhỏ khiến bạn mỉm cười. Giáng Sinh an lành nhé!"
+  ],
+  [
+    "Mimi gửi bạn một lời chúc cho những dự định còn nằm trong sổ.",
+    "Mong năm tới bạn có đủ thời gian để bắt đầu, có người sẵn lòng chỉ đường khi cần và có một ngày thật vui để đánh dấu điều mình vừa làm được."
+  ],
+  [
+    "Chúc bạn và gia đình một mùa Giáng Sinh ấm áp. Dù tối nay ngồi bên nhau hay chỉ kịp hỏi thăm nhau qua điện thoại, mong bạn được nghe thật nhiều tiếng cười.",
+    "Chúc cả nhà năm mới mạnh khỏe và có thêm nhiều dịp quây quần."
+  ],
+  [
+    "Một ngày làm việc dễ chịu đôi khi bắt đầu bằng một lời chào, một câu nhắc đúng lúc hay một bàn tay giúp đỡ khi đang bận.",
+    "Cảm ơn bạn đã là một phần trong những ngày làm việc của Mimi. Chúc bạn đi đâu cũng gặp được những người tử tế."
+  ],
+  [
+    "Nếu được tặng bạn thêm một ngày nghỉ, Mimi mong đó là một ngày bạn chẳng cần đặt báo thức.",
+    "Dậy muộn một chút, đi đâu đó tùy hứng hoặc ở nhà cả ngày cũng được. Chúc bạn năm mới có nhiều thời gian dành cho những điều mình thích."
+  ]
+]];
+function chooseLetter(){
+ const key='mimi-friends-2026-8';
+ let used=[];
+ try{const a=JSON.parse(localStorage.getItem(key));if(Array.isArray(a))used=a.filter(v=>Number.isInteger(v)&&v>=0&&v<variants.length)}catch{}
+ let choices=variants.map((_,i)=>i).filter(i=>!used.includes(i));
+ if(!choices.length){choices=variants.map((_,i)=>i).filter(i=>i!==used.at(-1));used=[]}
+ const id=choices[Math.floor(Math.random()*choices.length)];
+ try{localStorage.setItem(key,JSON.stringify([...used,id]))}catch{}
+ if(id)$('#wish').replaceChildren(...variants[id].map(t=>{const p=document.createElement('p');p.textContent=t;return p}));
+}
+let entered=false;
+for(const el of [star,go])el.disabled=true;
+unwrap.onclick=()=>{
+ if(unwrap.disabled)return;
+ unwrap.disabled=true;chooseLetter();gift.classList.add('opening');
+ setTimeout(()=>{entered=true;draw(0);$('main').classList.remove('intro')},quiet?0:850);
+ setTimeout(()=>{
+ gift.hidden=true;showSky();star.disabled=go.disabled=false;
+ star.focus({preventScroll:true});draw(0);
+ },quiet?0:1550);
+};
+let ignition=0,chimneys=[],elapsed=0;
+let w,h,m,u,d,seed,on=false,points=[],sparks=[],last=0;
+const rnd=()=> (seed=seed*16807%2147483647)/2147483647;
+function dot(g,x,y,r,color){g.fillStyle=color;g.beginPath();g.arc(x,y,r,0,7);g.fill()}
+function glow(g,x,y,r,color){let a=g.createRadialGradient(x,y,0,x,y,r);a.addColorStop(0,color);a.addColorStop(1,'transparent');dot(g,x,y,r,a)}
+function tri(x,y,b,l,col){c.fillStyle=col;c.beginPath();c.moveTo(x,y);c.lineTo(x+b,y+l);c.lineTo(x-b,y+l);c.fill()}
+function paint(){
+ seed=26;chimneys=[];points=[];w=canvas.clientWidth;h=canvas.clientHeight;m=w/2;u=Math.min(h*.39,w*.88);d=Math.min(devicePixelRatio,2);
+ for(let el of [canvas,bg]){el.width=w*d;el.height=h*d;el.getContext('2d').scale(d,d)}
+ for(let j=0;j<w*h/1800;j++)dot(c,rnd()*w,rnd()*h*.7,rnd()*1.2,'#fff8dbac');
+ let moonX=w*.82,moonY=h*.235,r=Math.min(w*.036,26);
+ glow(c,moonX,moonY,5*r,'#ffedb855');dot(c,moonX,moonY,r,'#fff3cf');
+ for(let layer=0;layer<2;layer++){
+ c.beginPath();c.moveTo(0,h);
+ for(let x=0;x<=w+5;x+=5)c.lineTo(x,h*(.45+layer*.07+.036*Math.sin(x/74+layer)+.025*Math.cos(x/36)) + rnd()*4);
+ c.lineTo(w,h);c.fillStyle=layer?'#223955':'#41567588';c.fill()}
+ for(let k=0;k<3;k++){
+ let y=h*(.64+k*.053);
+ for(let x=0;x<w+40;x+=9){let a=(20+rnd()*75)*(1+Math.abs(x-m)/w);tri(x,y-a+Math.cos(x/60)*15,a*.25,a+35,['#274865','#193854','#102941'][k])}
+ c.fillStyle=['#274865','#193854','#102941'][k];c.fillRect(0,y,w,h-y)}
+ for(let side of [-1,1])for(let x=m+side*(u*.405+19);x>-32&&x<w+32;x+=side*59){
+ let y=h*.724+rnd()*9,roof=y-38-rnd()*14;
+ c.fillStyle='#102039';c.fillRect(x-24,roof,48,y-roof);
+ c.fillRect(x+10,roof-21,8,23);chimneys.push([x+14,roof-23]);c.fillStyle='#d7edff';c.fillRect(x+9,roof-23,10,4);
+ tri(x,roof-24,31,28,'#e6f6ff');tri(x,roof-17,28,25,'#192844');
+ dot(c,x,roof-3,3,'#ffdc88');
+ for(let dx of [-14,14]){
+ glow(c,x+dx,y-19,22,'#ff9f4c77');c.fillStyle='#ffda89';c.fillRect(x+dx-5,y-26,10,14);
+ c.fillStyle='#603924';c.fillRect(x+dx,y-26,1,14);c.fillRect(x+dx-5,y-20,10,1)}
+ c.fillStyle='#50302a';c.fillRect(x-5,y-19,10,19);
+ for(let j=-22;j<=22;j+=7)dot(c,x+j,roof+7,1.4,'#ffe395')
+ }
+ for(let k=0;k<2;k++){c.fillStyle=k?'#102039':'#7294ae';c.beginPath();c.moveTo(0,h);for(let x=0;x<w+10;x+=8)c.lineTo(x,h*(.76+.045*k)+Math.sin(x/98+k*4)*12);c.lineTo(w,h);c.fill()}
+ c.save();c.translate(m,h*.35);c.scale(u/320,u/320);
+ glow(c,0,165,200,on?'#ffc86b55':'#8fffe522');
+ for(let k=6;k>=0;k--){
+ let y=80+k*37,b=31+k*16;
+ tri(0,y-92,b,92,'#09313a');
+ for(let j=0;j<340;j++){let t=rnd(),x=(rnd()*2-1)*b*t,v=y-88+t*83+8*Math.cos(x/9);tri(x,v,3+rnd()*8,9+rnd()*13,['#135150','#0c383e','#29645f','#0b4246'][j%4]);if(t>.93)dot(c,x,v,2+rnd()*4,'#adcfd8aa')}
+ }
+ for(let j=0;j<175;j++){let t=j/175,x=Math.cos(t*32)*t*118,y=26+279*t+11*Math.sin(t*32);
+ let color=j%9===0?'#ff7563':j%7===0?'#92ffeb':'#ffdb82';
+ if(on)glow(c,x,y,16,color+'99');dot(c,x,y,j%7?1.7:4,on?color:'#a4b9b7');points.push([m+x*u/320,h*.35+y*u/320,color])}
+ c.restore();draw(0)}
+const snow=Array.from({length:95},()=>[Math.random(),Math.random(),Math.random()+.35]);
+function winter(dt){
+ elapsed+=dt;
+ const t=elapsed/1000;
+ for(let i=0;i<3;i++){
+ const x=((t*(3+i)+w*(i*.43+.31))%(w+220))-110;
+ ctx.save();ctx.translate(x,h*(.22+i*.045));ctx.scale(1,.17);
+ glow(ctx,0,0,104,'#c4e9ff20');glow(ctx,53,-17,72,'#efdfff1a');ctx.restore();
+ }
+ for(const [x,y] of chimneys)for(let j=0;j<6;j++){
+ let f=(t*.24+j/6+Math.abs(x)*.01)%1;
+ dot(ctx,x+f*(14+6*Math.sin(t+f*6+x)),y-f*54,2+f*7,'rgba(230,242,255,'+(.21*(1-f))+')')
+ }
+ const f=(t+7.3)%10;
+ if(f<1.25&&!quiet){
+ const x=w*(.74-f*.46),y=h*(.06+f*.19);
+ for(let k=0;k<36;k++)dot(ctx,x+k*2,y-k,1.6-k*.04,'rgba(255,239,193,'+(Math.sin(f*2.51)*(1-k/36))+')');
+ glow(ctx,x,y,12,'#ffdeadcc');
+ }
+ if(ignition){
+ ignition=Math.min(2100,ignition+dt);
+ const n=Math.floor(175*ignition/2100);
+ for(let j=0;j<n;j++){
+ let [x,y,col]=points[j];if(j%3===0)glow(ctx,x,y,14,col+'99');dot(ctx,x,y,j%7?2:4,col)
+ }
+ if(n<175)glow(ctx,points[n][0],points[n][1],26,'#ffdf86');
+ else reveal();
+ }
+}
+function draw(dt){
+ ctx.clearRect(0,0,w,h);ctx.drawImage(bg,0,0,w,h);
+ if(!entered){
+ ctx.fillStyle='#09162b';ctx.fillRect(0,0,w,h);
+ glow(ctx,m,h*.52,Math.min(w*.88,h*.6),'#47768c');
+ }
+ if(entered)winter(dt);
+ for(let a of snow){a[1]=(a[1]+dt*a[2]*.00006)%1;dot(ctx,a[0]*w+10*Math.sin(a[1]*8),a[1]*h,a[2]**2*1.65,a[2]<.68?'#c5deff80':a[2]<1.1?'#edfaffbb':'#fffdf1ee')}
+ if(on)for(let j=0;j<175;j+=5){let p=points[j];dot(ctx,...p,1.8+Math.cos(last*.003+j),'#fffadf')}
+ for(let a of sparks){a.x+=a.v*dt;a.y-=dt*.055;a.r-=dt*.004;if(a.r>0)dot(ctx,a.x,a.y,a.r,'#ffe294')}sparks=sparks.filter(a=>a.r>0)}
+function loop(t){if(t-last>24){let dt=Math.min(50,t-last);last=t;draw(dt)}requestAnimationFrame(loop)}
+const mail=$('#mail');
+function light(){
+ if(!gift.hidden||ignition)return;
+ if(on){wishMenu();letter.showModal();letter.scrollTop=0;return}
+ if(quiet){reveal();return}
+ ignition=1;go.disabled=star.disabled=true;
+ go.textContent='Đang thắp sáng…';$('footer p').textContent='Ánh sao đang men theo từng nhành thông…'
+}
+mail.onclick=light;
+function reveal(){ignition=0;on=true;mail.hidden=false;star.disabled=go.disabled=false;paint();$('footer p').textContent='Có một lá thư của Mimi dưới tán thông…';go.textContent='Mở thư Giáng Sinh';star.setAttribute('aria-label','Mở thư')}
+go.onclick=star.onclick=light;
+canvas.onclick=e=>{let y=e.offsetY;if(Math.abs(e.offsetX-m)<u*.44&&y>h*.35&&y<h*.35+u)light()};
+canvas.onpointermove=canvas.onpointerdown=e=>{if(!quiet&&sparks.length<90)for(let i=0;i<3;i++)sparks.push({x:e.offsetX,y:e.offsetY,v:Math.random()*.1-.05,r:1+Math.random()*2})};
+$('dialog button').onclick=()=>letter.close();
+const skyStar=$('#skyStar'), dream=$('#dream'), area=$('#dreamInput'), note=$('#dreamNote');
+const wishKey='christmas-wish-2027:'+location.pathname+(location.hash.length>1?':personal':'');
+let savedWish='',persistent=false,mode='',noticeTimer;
+try{savedWish=localStorage.getItem(wishKey)||'';persistent=!!savedWish}catch{}
+function showSky(){skyStar.hidden=!savedWish}
+function wishMenu(){
+ let btn=letter.querySelector('.wishLink');
+ if(!btn){
+  btn=document.createElement('button');btn.className='wishLink';
+  letter.insertBefore(btn,letter.querySelector('button'));
+  btn.onclick=()=>{letter.close();openWish()};
+ }
+ btn.textContent=savedWish?'Đọc điều ước của bạn':'Viết điều ước cho năm 2027';
+}
+function renderWish(next){
+ mode=next;
+ const edit=mode==='edit',remove=mode==='delete';
+ $('#dreamTitle').textContent=remove?'Xóa điều ước này?':edit?'Một điều ước cho năm mới':'Điều ước của bạn';
+ $('#dreamText').hidden=edit;$('#dreamText').textContent=savedWish;
+ area.hidden=!edit;
+ if(edit)area.value=savedWish;
+ note.textContent=remove?'Ngôi sao cũng sẽ biến mất.':edit?'Tối đa 240 ký tự. Lưu trong trình duyệt này, không gửi cho Mimi. Người dùng chung trình duyệt có thể đọc được.':persistent?'Đã lưu trên trình duyệt này.':'Chỉ hiện trong lần mở trang này vì trình duyệt không lưu được.';
+ $('#sendDream').hidden=!edit;
+ $('#editDream').hidden=edit||remove;
+ $('#eraseDream').hidden=edit;
+ $('#eraseDream').textContent=remove?'Xác nhận xóa':'Xóa';
+ $('#exitDream').textContent=remove?'Hủy':edit?'Để sau':'Trở về làng tuyết';
+}
+function openWish(){renderWish(savedWish?'read':'edit');dream.showModal();if(!savedWish)area.focus()}
+skyStar.onclick=openWish;
+skyStar.onanimationend=()=>skyStar.classList.remove('rise');
+$('#editDream').onclick=()=>{renderWish('edit');area.focus()};
+$('#exitDream').onclick=()=>mode==='delete'?renderWish('read'):dream.close();
+function announce(text){
+ clearTimeout(noticeTimer);$('#skyNote').textContent=text;
+ noticeTimer=setTimeout(()=>$('#skyNote').textContent='',5500);
+}
+$('#eraseDream').onclick=()=>{
+ if(mode!=='delete'){renderWish('delete');return}
+ try{localStorage.removeItem(wishKey)}catch{if(persistent){note.textContent='Không thể xóa lúc này. Hãy thử lại.';return}}
+ savedWish='';persistent=false;showSky();dream.close();announce('Đã xóa điều ước.');go.focus({preventScroll:true})
+};
+$('#sendDream').onclick=()=>{
+ const value=area.value.trim();
+ if(!value){note.textContent='Viết một điều ước trước khi gửi nhé.';area.focus();return}
+ try{localStorage.setItem(wishKey,value);persistent=true}catch{
+  if(persistent){note.textContent='Không lưu được thay đổi. Điều ước cũ vẫn còn.';return}
+  persistent=false
+ }
+ savedWish=value;dream.close();showSky();
+ if(!quiet){skyStar.classList.remove('rise');void skyStar.offsetWidth;skyStar.classList.add('rise')}
+ skyStar.focus({preventScroll:true});
+ announce(persistent?'Chạm ngôi sao bên trái để đọc lại điều ước.':'Trình duyệt không lưu được. Điều ước chỉ hiện trong lần mở này.');
+};
+window.onresize=paint;paint();if(!quiet)requestAnimationFrame(loop);
+</script></html>
