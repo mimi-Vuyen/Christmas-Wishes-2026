@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Christmas Wishes 2026 • Onee-chan Edition</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#071328;color:#fff3d5;font:16px system-ui;text-align:center}main{position:relative;height:100svh;min-height:590px;overflow:hidden;background:radial-gradient(ellipse at 50% 85%,#846c98,#2c2851 49%,#060e23 95%)}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}
+header,footer{position:absolute;width:100%;pointer-events:none}header{top:6%}footer{bottom:5%}small{font:bold 10px system-ui;letter-spacing:3px;text-transform:uppercase;color:#f9d99b}
+h1,h2{font:normal clamp(41px,min(10vw,8vh),88px)/1 Georgia;margin:2vh 0 0;text-shadow:0 0 26px #ffd99b55}i{display:block;color:#ffdc95}button{pointer-events:auto;cursor:pointer;border:1px solid #ffdf99;border-radius:50px;background:#ffe3aa;color:#192540;font:bold 15px system-ui;padding:14px 28px;box-shadow:0 4px 28px #ffc66a40}
+footer p{font-size:14px;margin:0 0 15px;text-shadow:0 1px 4px #071328,0 1px 8px #071328}#top{position:absolute;left:50%;top:35%;transform:translate(-50%,-50%);background:none;border:0;box-shadow:none;color:#ffe298;font-size:46px;text-shadow:0 0 16px orange;padding:5px 18px}
+dialog{width:min(90%,395px);border:5px double #c29f64;background:#fff7e6;color:#24334c;border-radius:14px;padding:32px 24px}dialog::backdrop{background:#020b21bd}dialog small{color:#90542b}h2{font-size:33px;font-style:italic}dialog p{font:19px/1.55 Georgia}dialog button{background:#183351;color:white}button:active{opacity:.8}
+</style>
+<main><canvas aria-hidden="true"></canvas>
+<header><small>✧　24 · 12 · 2026　✧</small><h1>Christmas<i>Wishes</i></h1></header>
+<button id="top" aria-label="Thắp sáng cây thông">✦</button>
+<footer><p aria-live="polite">Chạm vào ngôi sao để thắp sáng cây thông</p><button id="go">Thắp sáng cây thông</button><div style="margin-top:17px"><small>Onee-chan Edition · Noël</small></div></footer></main>
+<dialog><small>❄　Merry Christmas　❄</small><h2>Giáng Sinh an lành!</h2><p>Chúc đêm nay thật dịu dàng. Mong ánh đèn bên cửa sổ soi đường về nhà, nơi có một tách trà ấm và một khoảng trời bình yên.</p><p>❄　2026　❄</p><button>Trở về dưới tán thông</button></dialog>
+<script>
+const $=s=>document.querySelector(s),canvas=$('canvas'),ctx=canvas.getContext('2d'),bg=document.createElement('canvas'),c=bg.getContext('2d'),go=$('#go'),star=$('#top'),letter=$('dialog'),quiet=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let w,h,m,u,d,seed,on=false,points=[],sparks=[],last=0;
+const rnd=()=> (seed=seed*16807%2147483647)/2147483647;
+function dot(g,x,y,r,color){g.fillStyle=color;g.beginPath();g.arc(x,y,r,0,7);g.fill()}
+function glow(g,x,y,r,color){let a=g.createRadialGradient(x,y,0,x,y,r);a.addColorStop(0,color);a.addColorStop(1,'transparent');dot(g,x,y,r,a)}
+function tri(x,y,b,l,col){c.fillStyle=col;c.beginPath();c.moveTo(x,y);c.lineTo(x+b,y+l);c.lineTo(x-b,y+l);c.fill()}
+function paint(){
+ seed=26;points=[];w=canvas.clientWidth;h=canvas.clientHeight;m=w/2;u=Math.min(h*.39,w*.88);d=Math.min(devicePixelRatio,2);
+ for(let el of [canvas,bg]){el.width=w*d;el.height=h*d;el.getContext('2d').scale(d,d)}
+ for(let j=0;j<w*h/1800;j++)dot(c,rnd()*w,rnd()*h*.7,rnd()*1.2,'#fff8dbac');
+ for(let k=0;k<3;k++){
+ let y=h*(.64+k*.053);
+ for(let x=0;x<w+40;x+=9){let a=(20+rnd()*75)*(1+Math.abs(x-m)/w);tri(x,y-a+Math.cos(x/60)*15,a*.25,a+35,['#274865','#193854','#102941'][k])}
+ c.fillStyle=['#274865','#193854','#102941'][k];c.fillRect(0,y,w,h-y)}
+ for(let x=8;x<w;x+=52+rnd()*55){
+ if(Math.abs(x-m)<u*.35)continue;
+ let y=h*.72+rnd()*20;c.fillStyle='#13223b';c.fillRect(x-16,y-22,32,23);tri(x,y-42,23,22,'#bacfe0');tri(x,y-37,20,19,'#21324b');
+ for(let a of [-8,5]){glow(c,x+a,y-10,20,'#ff9b4366');c.fillStyle='#ffd794';c.fillRect(x+a,y-14,5,8)}}
+ for(let k=0;k<2;k++){c.fillStyle=k?'#102039':'#456782';c.beginPath();c.moveTo(0,h);for(let x=0;x<w+10;x+=8)c.lineTo(x,h*(.76+.045*k)+Math.sin(x/98+k*4)*12);c.lineTo(w,h);c.fill()}
+ c.save();c.translate(m,h*.35);c.scale(u/320,u/320);
+ glow(c,0,165,200,on?'#ffc86b55':'#8fffe522');
+ for(let k=6;k>=0;k--){
+ let y=80+k*37,b=31+k*16;
+ tri(0,y-92,b,92,'#09313a');
+ for(let j=0;j<340;j++){let t=rnd(),x=(rnd()*2-1)*b*t,v=y-88+t*83+8*Math.cos(x/9);tri(x,v,3+rnd()*8,9+rnd()*13,['#135150','#0c383e','#29645f','#0b4246'][j%4]);if(t>.93)dot(c,x,v,2+rnd()*4,'#adcfd8aa')}
+ }
+ for(let j=0;j<175;j++){let t=j/175,x=Math.cos(t*32)*t*118,y=26+279*t+11*Math.sin(t*32);
+ let color=j%9===0?'#ff7563':j%7===0?'#ffaacb':'#ffdb82';
+ if(on)glow(c,x,y,16,color+'99');dot(c,x,y,j%7?1.7:4,on?color:'#a4b9b7');points.push([m+x*u/320,h*.35+y*u/320])}
+ c.restore();draw(0)}
+const snow=Array.from({length:95},()=>[Math.random(),Math.random(),Math.random()+.35]);
+function draw(dt){
+ ctx.clearRect(0,0,w,h);ctx.drawImage(bg,0,0,w,h);
+ for(let a of snow){a[1]=(a[1]+dt*a[2]*.00006)%1;dot(ctx,a[0]*w+10*Math.sin(a[1]*8),a[1]*h,a[2]*1.6,'#edfaffbb')}
+ if(on)for(let j=0;j<175;j+=5){let p=points[j];dot(ctx,...p,1.8+Math.cos(last*.003+j),'#fffadf')}
+ for(let a of sparks){a.x+=a.v*dt;a.y-=dt*.055;a.r-=dt*.004;if(a.r>0)dot(ctx,a.x,a.y,a.r,'#ffe294')}sparks=sparks.filter(a=>a.r>0)}
+function loop(t){if(t-last>24){let dt=Math.min(50,t-last);last=t;draw(dt)}requestAnimationFrame(loop)}
+function light(){if(on){letter.showModal();return}on=true;paint();$('footer p').textContent='Có một lời chúc dưới tán thông…';go.textContent='Mở lời chúc Giáng Sinh';star.setAttribute('aria-label','Mở lời chúc')}
+go.onclick=star.onclick=light;
+canvas.onclick=e=>{let y=e.offsetY;if(Math.abs(e.offsetX-m)<u*.44&&y>h*.35&&y<h*.35+u)light()};
+canvas.onpointermove=canvas.onpointerdown=e=>{if(!quiet&&sparks.length<90)for(let i=0;i<3;i++)sparks.push({x:e.offsetX,y:e.offsetY,v:Math.random()*.1-.05,r:1+Math.random()*2})};
+$('dialog button').onclick=()=>letter.close();window.onresize=paint;paint();if(!quiet)requestAnimationFrame(loop);
+</script></html>
+
+
