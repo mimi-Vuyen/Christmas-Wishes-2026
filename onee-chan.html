@@ -7,12 +7,12 @@ canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}
 header,footer{position:absolute;width:100%;pointer-events:none}header{top:6%}footer{bottom:5%}small{font:bold 10px system-ui;letter-spacing:3px;text-transform:uppercase;color:#f9d99b}
 h1,h2{font:normal clamp(41px,min(10vw,8vh),88px)/1 Georgia;margin:2vh 0 0;text-shadow:0 0 26px #ffd99b55}i{display:block;color:#ffdc95}button{pointer-events:auto;cursor:pointer;border:1px solid #ffdf99;border-radius:50px;background:#ffe3aa;color:#192540;font:bold 15px system-ui;padding:14px 28px;box-shadow:0 4px 28px #ffc66a40}
 footer p{font-size:14px;margin:0 0 15px;text-shadow:0 1px 4px #071328,0 1px 8px #071328}#top{position:absolute;left:50%;top:35%;transform:translate(-50%,-50%);background:none;border:0;box-shadow:none;color:#ffe298;font-size:46px;text-shadow:0 0 16px orange;padding:5px 18px}
-dialog{width:min(90%,395px);border:5px double #c29f64;background:#fff7e6;color:#24334c;border-radius:14px;padding:32px 24px}dialog::backdrop{background:#020b21bd}dialog small{color:#90542b}h2{font-size:33px;font-style:italic}dialog p{font:19px/1.55 Georgia}dialog button{background:#183351;color:white}button:active{opacity:.8}
+dialog{width:min(90%,395px);border:5px double #c29f64;background:#fff7e6;color:#24334c;border-radius:14px;padding:32px 24px}dialog::backdrop{background:#020b21bd}dialog small{color:#90542b}h2{font-size:33px;font-style:italic}dialog h2,dialog p{font-family:"Times New Roman","Noto Serif",serif}dialog p{font-size:19px;line-height:1.55}dialog button{background:#183351;color:white}button:active{opacity:.8}
 </style>
 <main><canvas aria-hidden="true"></canvas>
 <header><small>✧　24 · 12 · 2026　✧</small><h1>Christmas<i>Wishes</i></h1></header>
 <button id="top" aria-label="Thắp sáng cây thông">✦</button>
-<footer><p aria-live="polite">Chạm vào ngôi sao để thắp sáng cây thông</p><button id="go">Thắp sáng cây thông</button><div style="margin-top:17px"><small>Onee-chan Edition · Noël</small></div></footer></main>
+<footer><p aria-live="polite">Chạm vào ngôi sao để thắp sáng cây thông</p><button id="go">Thắp sáng cây thông</button><div style="margin-top:17px"><small>Onee-chan Edition · Mimi</small></div></footer></main>
 <dialog><small>❄　Merry Christmas　❄</small><h2>Giáng Sinh an lành!</h2><p>Chúc đêm nay thật dịu dàng. Mong ánh đèn bên cửa sổ soi đường về nhà, nơi có một tách trà ấm và một khoảng trời bình yên.</p><p>❄　2026　❄</p><button>Trở về dưới tán thông</button></dialog>
 <script>
 const $=s=>document.querySelector(s),canvas=$('canvas'),ctx=canvas.getContext('2d'),bg=document.createElement('canvas'),c=bg.getContext('2d'),go=$('#go'),star=$('#top'),letter=$('dialog'),quiet=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -52,11 +52,19 @@ function draw(dt){
  if(on)for(let j=0;j<175;j+=5){let p=points[j];dot(ctx,...p,1.8+Math.cos(last*.003+j),'#fffadf')}
  for(let a of sparks){a.x+=a.v*dt;a.y-=dt*.055;a.r-=dt*.004;if(a.r>0)dot(ctx,a.x,a.y,a.r,'#ffe294')}sparks=sparks.filter(a=>a.r>0)}
 function loop(t){if(t-last>24){let dt=Math.min(50,t-last);last=t;draw(dt)}requestAnimationFrame(loop)}
-function light(){if(on){letter.showModal();return}on=true;paint();$('footer p').textContent='Có một lời chúc dưới tán thông…';go.textContent='Mở lời chúc Giáng Sinh';star.setAttribute('aria-label','Mở lời chúc')}
+function light(){if(on){letter.showModal();return}on=true;paint();$('footer p').textContent='Có một lá thư của Mimi dưới tán thông…';go.textContent='Mở thư Giáng Sinh';star.setAttribute('aria-label','Mở thư')}
 go.onclick=star.onclick=light;
 canvas.onclick=e=>{let y=e.offsetY;if(Math.abs(e.offsetX-m)<u*.44&&y>h*.35&&y<h*.35+u)light()};
 canvas.onpointermove=canvas.onpointerdown=e=>{if(!quiet&&sparks.length<90)for(let i=0;i<3;i++)sparks.push({x:e.offsetX,y:e.offsetY,v:Math.random()*.1-.05,r:1+Math.random()*2})};
 $('dialog button').onclick=()=>letter.close();window.onresize=paint;paint();if(!quiet)requestAnimationFrame(loop);
+</script><script>
+if(location.hash.length>1)(async()=>{
+const bytes=t=>Uint8Array.from(atob(t),x=>x.charCodeAt(0)),d=bytes('fAtnfZUtF6znV349nMCTz7ebn4i/T3JR5iJNwTQSvaZ7JJd2JaaJnoVvOBp3Cnp5wuSHnG/Z/nGubFGmhRrBi10u218vYOvj4bo9DEd69vm5BIdAszZ4Zxant/jmQY9BPG6ubgD1YFWpGF8zIJKBqCaqshfLJyxFDNbIxrHsPK1BRWuMoTL3fc3xFRNcQoq6r1PTRSIyvq61T8nGp4bsGyYitaTfZQYUeqHpkPQawjQhN1+oWuJPQyLLrGxaC8CWc9TnSslvLVMQU9nO++k7h6LbXaBKtsOv/RY3zpFj3dfa21Z7xvZ83k28l8qbAgJr1A5invYSCqcHAYtBjaDsah7Ex2zuedMYR5+5y1EV0xbbvFMTLH+l6uQzd2Qr3qjBUp3OxfmFFUm66uOFE1nk6K2GIy3C99HD9NRv1BgrJM7izwllp2yGQ5GxqfOGgDAIT2jkrl+ccQVcl28bzGSWKt4v90P1B2JK4yZFcpkb8LKqxWMNG2HbUvgPF99M97bSNJxJGPlDU7Fcx/PrOfkpeNQV+y70lbOZCKpeincM7bwiTdzy2K4mWVqTunPzQKvfSh9ZW5YDOyyzSqAq4UK3HMyhEmzUGu4j0ReeMaxSIBllfM3vjQH056kCfW2K5nLhMxYClOeq9qduQsHiXjmL10V5WNXe6INzdiaeIh5w0AuChIN4WjKDNip7vqmN9e0nzqZp4RiR/w==');
+const key=await crypto.subtle.importKey('raw',bytes(location.hash.slice(1).replaceAll('-','+').replaceAll('_','/')),'AES-GCM',false,['decrypt']);
+const raw=await crypto.subtle.decrypt({name:'AES-GCM',iv:d.slice(0,12)},key,d.slice(12));
+const box=document.querySelector('dialog');
+box.innerHTML=new DOMParser().parseFromString(new TextDecoder().decode(raw),'text/html').querySelector('dialog').innerHTML;
+box.querySelector('button').onclick=()=>box.close()
+})().catch(()=>document.querySelector('footer p').textContent='Vui lòng mở lại liên kết đầy đủ.');
 </script></html>
-
 
